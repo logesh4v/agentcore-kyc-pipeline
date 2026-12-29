@@ -1,6 +1,6 @@
 # KYC in 90 Seconds
 
-[![CI](https://github.com/Poobalan1210/agentcore-kyc-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Poobalan1210/agentcore-kyc-pipeline/actions/workflows/ci.yml)
+[![CI](https://github.com/logesh4v/agentcore-kyc-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/logesh4v/agentcore-kyc-pipeline/actions/workflows/ci.yml)
 
 Agentic Know Your Customer (KYC) onboarding on Amazon Bedrock AgentCore, built for AWS re:Invent
 2026. AI agents gather the evidence, **a deterministic rules engine makes the decision**, and a person
@@ -87,7 +87,7 @@ Select the diagram to enlarge it, or use the [PNG](docs/diagrams/architecture.pn
 No AWS account is needed. With Python 3.12, Node.js 20+ and `make`:
 
 ```bash
-git clone https://github.com/Poobalan1210/agentcore-kyc-pipeline.git
+git clone https://github.com/logesh4v/agentcore-kyc-pipeline.git
 cd agentcore-kyc-pipeline
 make install        # Python environment and pinned dependencies
 make test           # the whole test suite
