@@ -1,0 +1,66 @@
+# --- secrets / environment ---------------------------------------------------
+# Real values (Cognito pool IDs, API URLs) — copy from the matching .env.local.example
+.env
+.env.*
+!.env.local.example
+!*.env.example
+
+# --- CDK ------------------------------------------------------------------
+infra/cdk.out/
+infra/cdk.out.*/
+# The review Lambda's staging copy of api/ + review/, rebuilt on every synth (api_stack.py)
+infra/.build/
+infra/cdk-outputs*.json
+cdk.context.json
+
+# --- account-specific debug/verification artifacts (real ARNs/account IDs, no secrets,
+# but not something to publish either — regenerate locally as needed) -----------------
+infra/verify_*.json
+spike/*.json
+spike/proj/**/.cli/
+spike/proj/**/st.json
+spike/*.log
+*.outputs.json
+
+# --- Cedar policies generated at deploy stage 2 (not source, regenerated) ----
+policies/generated/
+
+# --- Python -----------------------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Node / frontend ----------------------------------------------------------
+node_modules/
+frontend/**/dist/
+*.tsbuildinfo
+
+# --- demo assets that are generated, not source ------------------------------
+demo-assets/generated/
+
+# --- real personal photos dropped in for demo document generation (your own face,
+# not synthetic — keep it local, never push it to a shared repo) --------------------
+demo-assets/photos/*.jpg
+demo-assets/photos/*.jpeg
+demo-assets/photos/*.png
+!demo-assets/photos/README.md
+
+# --- demo video recorder, scripts and recordings: kept on the presenter's machine only ---------
+demo-video/
+
+# --- Claude Code: launch.json (the console's dev server) is shared, personal settings are not ---
+.claude/*
+!.claude/launch.json
+
+# --- OS / editor ------------------------------------------------------------
+.DS_Store
+*.swp
+
+# --- logs / scratch -----------------------------------------------------------
+*.log
+# --- execution exports (scripts/export_executions.py): real case ids, account-specific ----------
+exports/
